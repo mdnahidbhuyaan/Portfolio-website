@@ -15,7 +15,7 @@ const App = () => {
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#4f4f4f2e_1px,transparent_1px),linear-gradient(to_bottom,#4f4f4f2e_1px,transparent_1px)]">
 
       </div>
-      <div className='relative pt-15'>
+      <div className='relative pt-18'>
         <Navbar/>
         <About/>
         <Skill/>
