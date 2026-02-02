@@ -90,7 +90,7 @@ useEffect(()=>{
       {/* mobile items */}
       
         {isOpen && (
-            <div className='absolute top-16 left-1/2 transform -translate-x-1/2 w-4/5 bg-[#fafaff] bg-opacity-50 backdrop-filter backdrop-blur-lg z-50 rounded-lg shadow-lg'>
+            <div className='absolute top-16 left-1/2 transform -translate-x-1/2 w-4/5 bg-[#7b7b82] bg-opacity-50 backdrop-filter backdrop-blur-lg z-50 rounded-lg shadow-lg'>
                    <ul className='flex flex-col items-center space-y-4 py-4 text-xl text-gray-950 font-semibold'>
                       {menuItems.map((item)=>(
                         <li key={item.id} className={`hover:text-white cursor-pointer ${activeSection === item.id ? "text-[#8245ec]":""}`}>
@@ -100,8 +100,21 @@ useEffect(()=>{
                           </button>
                         </li>
                       ))}
-                      <div>
-                        
+                      <div className=' flex space-x-4 '>
+                         <a href="https://github.com/mdnahidbhuyaan"
+          target='_blank'
+          rel="noopener noreferrer"
+          className='text-gray-300 hover:text-gray-950'
+          >
+            <FaGithub size={24}/>
+          </a>
+              <a href="https://www.linkedin.com/in/mdnahid0011/"
+          target='_blank'
+          rel="noopener noreferrer"
+          className='text-gray-300 hover:text-white'
+          >
+            <FaLinkedin size={24}/>
+          </a>
                       </div>
                    </ul>
             </div>

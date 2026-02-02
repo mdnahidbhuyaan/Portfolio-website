@@ -1,13 +1,12 @@
 import React from 'react'
-import Navbar from "./components/Navbar/Navbar"
-import About from "./components/About/About"
-import Contact from "./components/Contact/Contact"
-import Education from "./components/Education/Education"
-import Footer from "./components/Footer/Footer"
-import Skill from "./components/Skill/Skill"
-import Work from "./components/Work/Work"
-import Experience from "./components/Experience/Experience"
-
+import Navbar from './components/Navbar/Navbar'
+import About from './components/About/About'
+import Skill from './components/Skill/Skill'
+import Experience from './components/Experience/Experience'
+import Work from './components/Work/Work'
+import Education from './components/Education/Education'
+import Contact from './components/Contact/Contact'
+import Footer from './components/Footer/Footer'
 
 const App = () => {
   return (
