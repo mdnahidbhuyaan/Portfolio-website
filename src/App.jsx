@@ -23,6 +23,7 @@ const App = () => {
         <Education/>
         <Footer/>
         <Contact/>
+        <h1>B</h1>
       </div>
     </div>
   )
